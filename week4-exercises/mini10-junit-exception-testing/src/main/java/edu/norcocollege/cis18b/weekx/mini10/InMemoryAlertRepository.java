@@ -8,11 +8,14 @@ public class InMemoryAlertRepository implements AlertRepository {
 
     @Override
     public void save(Alert alert) throws AlertStorageException {
-        // TODO: Save the alert to the list.
+        if (alert == null) {
+            throw new AlertStorageException("Cannot save null alert.");
+        }
+        alerts.add(alert);
     }
 
     @Override
     public List<Alert> findAll() {
-        return new ArrayList<>(alerts);
+        return new ArrayList<>(alerts); 
     }
 }
