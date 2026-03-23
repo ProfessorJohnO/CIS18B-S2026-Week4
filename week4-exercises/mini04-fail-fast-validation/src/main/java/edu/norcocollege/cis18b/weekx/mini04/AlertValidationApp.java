@@ -13,14 +13,14 @@ public class AlertValidationApp {
         // TODO: Validate the invalid alert and print the exception message.
         try {
             validator.validate(validAlert);
-            System.out.println("The alert validation was successful");
+            System.out.println("New alert was detected");
         } catch (InvalidAlertException e){
             System.out.println("Invalid Alert:" + e.getMessage());
         }
 
         try {
             validator.validate(invalidAlert);
-            System.out.println("The alert validation was successful");
+            System.out.println("New alert was detected");
         }
         catch (InvalidAlertException ex)
         {

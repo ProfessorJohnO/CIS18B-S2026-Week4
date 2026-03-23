@@ -8,6 +8,7 @@ public class AlertService {
 
     public void addObserver(AlertObserver observer) {
         // TODO: Add the observer to the list.
+        observers.add(observer);
     }
 
     public void processAlert(Alert alert) {
