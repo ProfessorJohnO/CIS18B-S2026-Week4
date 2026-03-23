@@ -5,12 +5,10 @@ public class AlertValidatorDemo {
     public static void validateAlert(Alert alert) throws InvalidAlertException {
         // TODO: Throw InvalidAlertException if the message is null or blank.
         // TODO: Throw InvalidAlertException if the level is null.
-        if (alert.getMessage() == null || alert.getMessage() == "")
-        {
+        if (alert.getMessage() == null || alert.getMessage() == "") {
             throw new InvalidAlertException("Alert message is blank or null");
         }
-        if (alert.getLevel() == null)
-        {
+        if (alert.getLevel() == null) {
             throw new InvalidAlertException("Alert level is null");
         }
     }

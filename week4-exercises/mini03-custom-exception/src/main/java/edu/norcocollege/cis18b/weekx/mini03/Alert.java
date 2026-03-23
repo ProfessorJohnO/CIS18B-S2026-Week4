@@ -13,18 +13,15 @@ public class Alert {
     }
 
     /* TODO: Create getters and setters for this as well */
-    public int getID()
-    {
+    public int getID() {
         return id;
     }
 
-    public String getMessage() 
-    {
+    public String getMessage() {
         return message;
     }
 
-    public AlertLevel getLevel()
-    {
+    public AlertLevel getLevel() {
         return level;
     }
 }

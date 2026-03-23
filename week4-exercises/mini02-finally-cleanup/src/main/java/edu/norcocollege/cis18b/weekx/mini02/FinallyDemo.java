@@ -5,8 +5,6 @@ public class FinallyDemo {
         // TODO: Print "Opening alert stream..."
         System.out.println("Opening alert stream...");
 
-
-
         try {
             // TODO: Intentionally throw a RuntimeException with a helpful message.
             throw new RuntimeException("Connection has falied");

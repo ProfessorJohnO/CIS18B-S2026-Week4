@@ -21,8 +21,7 @@ public class BuiltInExceptionDemo {
         try {
             String index = alerts[3];
             System.out.println(index);
-        }
-        catch(IndexOutOfBoundsException e) {
+        } catch(IndexOutOfBoundsException e) {
             System.out.println("Error: Invalid alert index.");
         }
 

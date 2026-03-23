@@ -21,12 +21,10 @@ public class AlertValidationApp {
         try {
             validator.validate(invalidAlert);
             System.out.println("New alert was detected");
-        }
-        catch (InvalidAlertException ex)
+        } catch (InvalidAlertException ex)
         {
             System.out.println("Invalid Alert: " + ex.getMessage());
-        }
-        finally {
+        } finally {
             System.out.println("Program ended");
         }
 
