@@ -9,6 +9,10 @@ public class DecoratorApp {
         // TODO: Handle the alert.
 
         BasicAlertHandler handle = new BasicAlertHandler();
+
+        LoggingAlertHandlerDecorator decorate = new LoggingAlertHandlerDecorator(handle);
+
+        decorate.handle(alert);
         
     }
 }
