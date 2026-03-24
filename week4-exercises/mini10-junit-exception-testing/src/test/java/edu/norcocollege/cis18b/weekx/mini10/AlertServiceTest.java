@@ -10,9 +10,11 @@ public class AlertServiceTest {
     void shouldStoreSuccessfullyProcessedAlert() throws Exception {
         AlertService service = new AlertService(new InMemoryAlertRepository());
         Alert alert = new Alert(1, "Unauthorized login attempt", AlertLevel.CRITICAL);
+        
+        // Process alert
+        service.processAlert(alert);
 
-        // TODO: Process the alert.
-        // TODO: Assert that one alert was stored.
+        // One alert saved
         assertEquals(1, 0);
     }
 
@@ -21,7 +23,7 @@ public class AlertServiceTest {
         AlertService service = new AlertService(new AlwaysFailRepository());
         Alert alert = new Alert(2, "Disk failure", AlertLevel.CRITICAL);
 
-        // TODO: Replace null with a lambda that calls processAlert(alert).
-        assertThrows(AlertStorageException.class, null);
+        // Null replaced with lambda that calls processAlert(alert)
+        assertThrows(AlertStorageException.class, () -> service.processAlert(alert));
     }
 }

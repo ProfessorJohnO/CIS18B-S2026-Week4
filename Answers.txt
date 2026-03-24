@@ -1,0 +1,11 @@
+1. The difference between checked and unchecked exceptions is checked exceptions are checked at 
+compile time while unchecked exceptions are checked at run time.
+
+2. The most appropriate time to use a custom exception is when you have a program that
+ needs specific error handling that the built-in exceptions don't provide. 
+
+3. Exception translation is useful in layered systems because it saves the cause of an exception
+when another occurs, as well as improving APIs.
+
+4. The observer pattern can improve error handling by alerting/notifying other objects of a system
+that an error occurred in one object.  

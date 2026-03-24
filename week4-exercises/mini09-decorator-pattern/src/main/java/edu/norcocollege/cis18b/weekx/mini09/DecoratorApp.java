@@ -4,8 +4,14 @@ public class DecoratorApp {
     public static void main(String[] args) {
         Alert alert = new Alert(1, "CPU usage exceeded threshold", AlertLevel.CRITICAL);
 
-        // TODO: Create a BasicAlertHandler.
-        // TODO: Wrap it in LoggingAlertHandlerDecorator.
-        // TODO: Handle the alert.
+        // Creates BasicAlertHandler object
+        BasicAlertHandler handle = new BasicAlertHandler();
+
+        // Wraps BasicAlertHandler object in LoggingAlertHandlerDecorator object
+        LoggingAlertHandlerDecorator decorate = new LoggingAlertHandlerDecorator(handle);
+        
+        // Handles alert
+        decorate.handle(alert);
+        
     }
 }

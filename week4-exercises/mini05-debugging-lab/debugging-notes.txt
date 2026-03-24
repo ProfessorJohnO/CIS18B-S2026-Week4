@@ -1,1 +1,19 @@
-TODO: Replace this text with your debugging notes.
+I've set up a breakpoint on Line 9 of DebuggingDemo.java to debug the program and see
+what the issue is. 
+
+I ran the program in deubug mode and slowly stepped over the breakpoint to land on the 
+problem that was occuring using the call stack. 
+
+The program was giving me a IndexOutOfBoundsException with the message: "Index 3 out of
+bounds for length 3"
+
+The call stack ran the first 3 loops fine, then the call stack stepped over the breakpoint 
+a 4th time and paused on the exception. It is clear that the for loop is attempting 
+to print out 4 objects at index 3 from the array when there's only 3 objects in the array 
+and stops at index 2.
+
+The root of the error is the syntax of the for loop parameter "i <= alerts.length" as 
+the operator should be < rather than <=.
+
+I went in and fix the syntax of the for loop parameter and it no longer threw an excception.
+Therefore, the code ran with no errors.
