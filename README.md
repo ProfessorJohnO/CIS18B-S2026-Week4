@@ -608,6 +608,13 @@ Professional systems often include:
 Answer the following:
 
 1. What is the difference between checked and unchecked exceptions?
+A checked exception is an anticipated error that occurs during compile time from while unchecked exceptions are checked at runtime.
+
 2. When should you create a custom exception?
+You should create a custom exception when the exception type that you need is not represented in Java.
+
 3. Why is exception translation useful in layered systems?
+It is useful in layered systems because it will allow the code to look clean and meaningful.
+
 4. How can the Observer pattern improve error reporting?
+The observer pattern can improve error reporting by allowing errors to be reported from other sources.
