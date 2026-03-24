@@ -1,8 +1,8 @@
 package edu.norcocollege.cis18b.weekx.mini03;
 
-/* TODO: Make this an enum */
+// change to enum
 public enum AlertLevel {
-    // TODO: Add at least INFO, WARNING, and CRITICAL.
+    // add values to enum
     INFO, 
     WARNING, 
     CRITICAL

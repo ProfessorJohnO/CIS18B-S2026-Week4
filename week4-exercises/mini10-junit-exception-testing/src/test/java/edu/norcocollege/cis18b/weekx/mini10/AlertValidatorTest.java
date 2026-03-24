@@ -20,7 +20,7 @@ public class AlertValidatorTest {
         AlertValidator validator = new AlertValidator();
         Alert alert = new Alert(1, "   ", AlertLevel.WARNING);
 
-        //Replaced null with lambda that validates the alert.
+        // Replaced null with lambda that validates the alert.
         assertThrows(InvalidAlertException.class, () -> validator.validate(alert));
     }
 
@@ -29,7 +29,7 @@ public class AlertValidatorTest {
         AlertValidator validator = new AlertValidator();
         Alert alert = new Alert(1, "Disk usage high", null);
 
-        //Replaced null with lambda that validates the alert.
+        // Replaced null with lambda that validates the alert.
         assertThrows(InvalidAlertException.class, () -> validator.validate(alert));
     }
 }

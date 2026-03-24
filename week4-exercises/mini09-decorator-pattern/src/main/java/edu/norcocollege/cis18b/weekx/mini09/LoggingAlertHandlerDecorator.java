@@ -9,13 +9,14 @@ public class LoggingAlertHandlerDecorator implements AlertHandler {
 
     @Override
     public void handle(Alert alert) {
-        // TODO: Print a message before delegating.
-        // TODO: Call the wrapped handler.
-        // TODO: Print a message after delegating.
+        
+        // Prints message before delegating
         System.out.println("LOG: Alert received");
 
+        // calls wrapped handler
         wrapped.handle(alert);
 
+        // Prints message after delegating
         System.out.println("LOG: Alert processed");
     }
 }
