@@ -6,6 +6,8 @@ public class DecoratorApp {
 
         // TODO: Create a BasicAlertHandler.
         // TODO: Wrap it in LoggingAlertHandlerDecorator.
+        AlertHandler handler = new LoggingAlertHandlerDecorator(new BasicAlertHandler());
         // TODO: Handle the alert.
+        handler.handle(alert);
     }
 }

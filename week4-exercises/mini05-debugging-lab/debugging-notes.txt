@@ -1,1 +1,3 @@
-TODO: Replace this text with your debugging notes.
+The bug was that the index was going out of bounds and thus failed everytime it ran.
+I found the bug error by compiling the file with mvn compile and then running it with mvn exec:java and it would tell me why the
+project was failing. The fix for the project was removing the '=' from the '<=" in the for loop.

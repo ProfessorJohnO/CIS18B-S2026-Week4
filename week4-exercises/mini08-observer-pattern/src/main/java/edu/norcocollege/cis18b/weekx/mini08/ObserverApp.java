@@ -5,6 +5,10 @@ public class ObserverApp {
         AlertService service = new AlertService();
 
         // TODO: Register at least two observers.
+        service.addObserver(new EmailAlertObserver());
+        service.addObserver(new LogAlertObserver());
         // TODO: Process one alert.
+        Alert alert = new Alert(1, "Unauthorized Login", AlertLevel.CRITICAL);
+        service.processAlert(alert);
     }
 }
