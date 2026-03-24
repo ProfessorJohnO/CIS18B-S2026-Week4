@@ -12,7 +12,7 @@ public class AlertService {
     }
 
     public void processAlert(Alert alert) {
-        System.out.println("Processing alert");
+        System.out.println("Processing alert: " + alert.message());
         // TODO: Notify all observers.
         for (AlertObserver o : observers) {
             o.onAlert(alert);
