@@ -9,8 +9,12 @@ public class InMemoryAlertRepository implements AlertRepository {
     @Override
     public void save(Alert alert) throws AlertStorageException {
         // TODO: Save the alert or simulate a failure.
+     try {
+        alerts.add(alert);
+     } catch (Exception ex) {
+        throw new AlertStorageException("Failed to save alert", ex);
+     }
     }
-
     public List<Alert> findAll() {
         return new ArrayList<>(alerts);
     }
