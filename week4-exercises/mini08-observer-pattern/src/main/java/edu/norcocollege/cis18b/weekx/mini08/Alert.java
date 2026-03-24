@@ -1,3 +1,37 @@
 package edu.norcocollege.cis18b.weekx.mini08;
 
-public record Alert(int id, String message, AlertLevel level) { }
+public class Alert {
+    private int id;
+    private String message;
+    private AlertLevel level;
+
+    public Alert(int id, String message, AlertLevel level) {
+        this.id = id;
+        this.message = message;
+        this.level = level;
+     }
+
+     public int getId() {
+        return id;
+     }
+     public void setId(int id) {
+    this.id = id;
+    }
+
+    public String getMessage() {
+        return message;
+    }
+
+    public void setMessage(String message) {
+        this.message = message;
+    }
+
+    public AlertLevel getLevel() {
+        return level;
+    }
+
+    public void setLevel(AlertLevel level) {
+        this.level = level;
+
+    }
+}
