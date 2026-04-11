@@ -8,6 +8,19 @@ public class AlertValidationApp {
         Alert invalidAlert = new Alert(2, "   ", null);
 
         // TODO: Validate the valid alert and print a success message.
+        try
+        {
+            validator.validate(validAlert);
+
+            System.out.println("This is a valid alert.\n");
+
+            validator.validate(invalidAlert);
+        }
+
         // TODO: Validate the invalid alert and print the exception message.
+        catch (invalidAlertException IA)
+        {
+            System.out.println("Invalid Alert: " + IA.getMessage() + "\n");
+        }
     }
 }
