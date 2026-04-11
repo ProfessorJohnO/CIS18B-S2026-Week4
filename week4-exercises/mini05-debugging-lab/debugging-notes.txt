@@ -1,1 +1,11 @@
 TODO: Replace this text with your debugging notes.
+
+1. What the bug was?
+    In the for loop, the "comparison/check" says <= instead of < , which causes the ArrayIndexOutOfBoundsException.
+
+2. How you found instead.
+    In the terminal after running the program, it let's us know that the exception has been caught.
+
+3. What change fixed it?
+    Changing the <= int < helps fix it by keeping the for loop within the size or length of the array.
+        One could also change the "i = 0" to "i = 1" instead.
