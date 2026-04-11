@@ -5,6 +5,10 @@ public class ObserverApp {
         AlertService service = new AlertService();
 
         // TODO: Register at least two observers.
+        service.addObserver(new EmailAlertObserver());
+        service.addObserver(new LogAlertObserver());
+
         // TODO: Process one alert.
+        service.processAlert(new Alert(1, "CPU usage too high.", AlertLevel.CRIICAL));
     }
 }
