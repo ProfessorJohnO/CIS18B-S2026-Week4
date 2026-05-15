@@ -9,7 +9,12 @@ public class AlertService {
     }
 
     public void processAlert(Alert alert) throws InvalidAlertException, AlertStorageException {
-        // TODO: Validate the alert, then save it.
+
+        // 1. Validate alert
+        validator.validate(alert);
+
+        // 2. Save alert
+        repository.save(alert);
     }
 
     public int getAlertCount() {

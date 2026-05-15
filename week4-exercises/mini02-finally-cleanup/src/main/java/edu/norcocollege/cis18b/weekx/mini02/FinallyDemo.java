@@ -2,14 +2,19 @@ package edu.norcocollege.cis18b.weekx.mini02;
 
 public class FinallyDemo {
     public static void main(String[] args) {
-        // TODO: Print "Opening alert stream..."
+
+        // Print opening message
+        System.out.println("Opening alert stream...");
 
         try {
-            // TODO: Intentionally throw a RuntimeException with a helpful message.
+            // Force an error
+            throw new RuntimeException("Connection failed");
         } catch (RuntimeException ex) {
-            // TODO: Print the error message in a friendly format.
+            // Friendly error message
+            System.out.println("Error: " + ex.getMessage());
         } finally {
-            // TODO: Print "Closing alert stream..."
+            // Always runs
+            System.out.println("Closing alert stream...");
         }
     }
 }
