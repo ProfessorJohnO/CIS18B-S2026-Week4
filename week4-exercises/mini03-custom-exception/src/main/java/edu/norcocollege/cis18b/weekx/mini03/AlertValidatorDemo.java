@@ -3,8 +3,16 @@ package edu.norcocollege.cis18b.weekx.mini03;
 public class AlertValidatorDemo {
 
     public static void validateAlert(Alert alert) throws InvalidAlertException {
-        // TODO: Throw InvalidAlertException if the message is null or blank.
-        // TODO: Throw InvalidAlertException if the level is null.
+        
+        // Check for null or blank message
+        if (alert.getMessage() == null || alert.getMessage().isBlank()) {
+            throw new InvalidAlertException("Alert message cannot be null or blank.");
+        }
+
+        // Check for null level
+        if (alert.getLevel() == null) {
+            throw new InvalidAlertException("Alert level cannot be null");
+        }
     }
 
     public static void main(String[] args) {
