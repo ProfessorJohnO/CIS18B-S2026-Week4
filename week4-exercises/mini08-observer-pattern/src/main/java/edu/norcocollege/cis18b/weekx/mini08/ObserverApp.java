@@ -4,7 +4,12 @@ public class ObserverApp {
     public static void main(String[] args) {
         AlertService service = new AlertService();
 
-        // TODO: Register at least two observers.
-        // TODO: Process one alert.
+        // Register at least two observers
+        service.addObserver(new EmailAlertObserver());
+        service.addObserver(new LogAlertObserver());
+
+        // Process one alert
+        Alert alert = new Alert(1, "Database connection lost", Alertlevel.CRITICAL);
+        service.processAlert(alert);
     }
 }

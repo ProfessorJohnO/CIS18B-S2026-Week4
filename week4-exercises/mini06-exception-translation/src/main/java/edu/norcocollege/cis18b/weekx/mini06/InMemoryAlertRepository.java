@@ -4,11 +4,12 @@ public class InMemoryAlertRepository implements AlertRepository {
     @Override
     public void save(Alert alert) throws AlertStorageException {
         try {
-            // TODO: Simulate a low-level failure.
-            // Example: throw new RuntimeException("Database connection failed");
+            // Low-level simulated failure
+            throw new RuntimeException("Simulated storage engine failure.");
         } catch (RuntimeException ex) {
             // TODO: Translate the exception into AlertStorageException.
             // Preserve the original cause.
+            throw new AlertStorageException("Failed to save aleart...", ex);
         }
     }
 }

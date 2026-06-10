@@ -11,8 +11,21 @@ public class AlertService {
 
     public void processAlert(Alert alert)
             throws InvalidAlertException, AlertStorageException, AlertProcessingException {
-        // TODO: Validate the alert.
-        // TODO: Save the alert.
-        // TODO: Wrap unexpected errors in AlertProcessingException.
+        
+        try {
+            // Validate the alert
+            validator.validate(alert);
+        
+            // Save the alert
+            repository.save(alert);
+
+        } catch (InvalidAlertException | AlertStorageException ex) {
+            throw ex;
+
+        } catch (Exception ex) {    
+            // Wrap unexpected errors in AlertProcessingException
+            throw new AlertProcessingException(
+                "Unexpect error while processing alert.", ex);
+        }
     }
 }

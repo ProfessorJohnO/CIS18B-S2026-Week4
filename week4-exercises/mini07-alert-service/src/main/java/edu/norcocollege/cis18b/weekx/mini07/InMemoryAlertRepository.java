@@ -8,7 +8,13 @@ public class InMemoryAlertRepository implements AlertRepository {
 
     @Override
     public void save(Alert alert) throws AlertStorageException {
-        // TODO: Save the alert or simulate a failure.
+        try {
+            // Simulate low-level failure
+            throw new RuntimeException("Simulated storage engine failure.");
+        } catch (RuntimeException ex) {
+            // Translate exception
+            throw new AlertStorageException("Failed to save alert.");
+        }
     }
 
     public List<Alert> findAll() {
