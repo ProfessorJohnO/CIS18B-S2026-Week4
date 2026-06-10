@@ -1,1 +1,7 @@
-TODO: Replace this text with your debugging notes.
+The bug: the bug was in line 8, specifically the code i <= alerts.length.
+
+Running in debug, it tries access alerts[3], which does not exist,
+since the array is only up to 2 (alerts[2]).
+
+The fix was removing the = from i <= alerts.length to the code reading
+i < alerts.lenght.
